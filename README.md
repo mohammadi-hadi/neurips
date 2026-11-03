@@ -85,4 +85,8 @@ python src/13_check_links.py   # checks every link
 
 Inspired by Jay Alammar's [Illustrated NeurIPS 2025](https://newsletter.languagemodels.co/p/the-illustrated-neurips-2025-a-visual).
 
+## Licence
+
+Code: MIT. Paper metadata: NeurIPS paper lists and paper pages (neurips.cc).
+
 Author: Hadi Mohammadi · [mohammadi.cv](https://mohammadi.cv)
