@@ -1,4 +1,13 @@
+<div align="center">
+
 # NeurIPS Atlas
+
+[![Live site](https://img.shields.io/badge/live%20site-mohammadi.cv%2Fneurips-1E3A5F.svg)](https://mohammadi.cv/neurips/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+*What NeurIPS papers are about and how the conference changes.*
+
+</div>
 
 **Live site: [mohammadi.cv/neurips](https://mohammadi.cv/neurips/)** · 2026 edition: [mohammadi.cv/neurips/2026](https://mohammadi.cv/neurips/2026/)
 
