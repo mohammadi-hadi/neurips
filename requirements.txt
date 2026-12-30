@@ -9,4 +9,4 @@ matplotlib==3.11.2
 datamapplot==0.7.3
 requests==2.34.2
 plotly==7.1.0
-pyarrow==26.0.0
+pyarrow==26.0.1
