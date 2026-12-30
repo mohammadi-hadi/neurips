@@ -2,7 +2,7 @@ pandas==2.3.3
 numpy==2.5.4
 scikit-learn==1.9.1
 umap-learn==0.5.12
-sentence-transformers==6.1.0
+sentence-transformers==6.3.0
 torch==2.14.1
 transformers==5.25.0
 matplotlib==3.11.2
